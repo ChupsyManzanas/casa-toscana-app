@@ -1,0 +1,1 @@
+import{j as o}from"./index-DfrAdpyz.js";import{d5 as t}from"./View3D-B7D1QJax.js";import{g as r}from"./glazed-geometry-C43DBdjM.js";function a(){return o.jsx(t,{geometryAdapter:r})}export{a as default};
